@@ -1,7 +1,7 @@
 /* =====================================================================
    The Line — "Kitchen Almanac" design
    An early-web reference site: Georgia and Verdana, ruled tables with
-   every grid line showing, a green title bar, underlined links.
+   every grid line showing, a pink title bar, underlined links.
    Loaded after styles.css. Delete this file (and its <link> line in
    index.html) to go back to the previous look.
 
@@ -9,8 +9,8 @@
    ===================================================================== */
 :root {
   /* ---- Main colors ------------------------------------------------ */
-  --green:      #1F4D3A;   /* title bar, buttons, links                   */
-  --green-dark: #163829;   /* buttons when you hover over them            */
+  --green:      #8E2A55;   /* title bar, buttons, links                   */
+  --green-dark: #6E1F42;   /* buttons when you hover over them            */
   --butter:     #B8902C;   /* old gold: highlights                        */
   --butter-bg:  #F3EBD3;   /* soft gold: selected dish, notes, totals     */
   --bg:         #FBF9F5;   /* page background (warm paper)                */
@@ -28,7 +28,7 @@
   --puzzle: #4E4A7A; --puzzle-bg: #E8E6F0;
   /* ================================================================ */
 
-  --hover: #F6F2E7;  --track: #ECE8DE;  --link: #1F4D3A;
+  --hover: #F6F2E7;  --track: #ECE8DE;  --link: #8E2A55;
 
   --radius-lg: 0; --radius: 0; --radius-sm: 0;
   --serif: Georgia, 'Times New Roman', serif;
@@ -40,7 +40,7 @@ a, .linkbtn { color: var(--link); text-decoration: underline; }
 
 /* ---------- Title bar ---------- */
 header { background: var(--green); border-bottom: 1px solid var(--ink); padding: 14px clamp(16px, 4vw, 40px) 0; }
-.brand .sub { color: #C9D7CE; font-size: 11.5px; letter-spacing: 0.04em; }
+.brand .sub { color: #EBCBD9; font-size: 11.5px; letter-spacing: 0.04em; }
 .brand-mark { display: none; }
 
 .brand .wordmark { font-size: 32px; color: #FBF9F5; }
@@ -49,7 +49,7 @@ header { background: var(--green); border-bottom: 1px solid var(--ink); padding:
 header { position: relative; z-index: 30; padding-bottom: 0; }
 .header-top { flex-wrap: nowrap; gap: 18px; }
 .where { margin-left: auto; text-align: right; min-width: 0; }
-.where-rest { color: #C9D7CE; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.where-rest { color: #EBCBD9; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .where-page { color: #FBF9F5; font-family: var(--serif); font-size: 20px; font-weight: 700; white-space: nowrap; }
 @media (max-width: 560px) { .brand .sub, .where-rest { display: none; } .where-page { font-size: 16px; } .brand .wordmark { font-size: 26px; } }
 
@@ -219,18 +219,18 @@ table.ingredients tfoot td { border-top: 2px solid var(--ink); }
 }
 select, input, textarea { border-radius: 0; border-color: var(--line-strong); font-family: Verdana, sans-serif; }
 
-/* ---------- Sign-in: the kitchen behind a dark green wash ---------- */
-.screen.center { position: relative; isolation: isolate; overflow: hidden; background: #163829; padding-top: 40px; padding-bottom: 40px; }
+/* ---------- Sign-in: the kitchen behind a dark pink wash ---------- */
+.screen.center { position: relative; isolation: isolate; overflow: hidden; background: #6E1F42; padding-top: 40px; padding-bottom: 40px; }
 .screen.center::before {   /* the photo, softened a little */
   content: ""; position: absolute; inset: -16px; z-index: -2;
   background: url("images/kitchen.jpg") center 35% / cover no-repeat; filter: blur(3px) saturate(0.75);
 }
-.screen.center::after {    /* the green slip over it */
+.screen.center::after {    /* the pink slip over it */
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(160deg, rgba(20, 52, 38, 0.93) 0%, rgba(31, 77, 58, 0.78) 48%, rgba(12, 32, 23, 0.95) 100%);
+  background: linear-gradient(160deg, rgba(82, 22, 49, 0.93) 0%, rgba(142, 42, 85, 0.78) 48%, rgba(48, 12, 28, 0.95) 100%);
 }
 .stage .wordmark { color: #FBF9F5; }
-.tagline { color: #C9D7CE; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; }
+.tagline { color: #EBCBD9; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; }
 .auth-card { border-top: 8px solid var(--butter); padding: 26px 30px 26px; }
 .auth-card h2 { font-size: 26px; margin-top: 4px; }
 
@@ -466,26 +466,26 @@ footer { color: var(--ink-2); }
    Same layout, darker paper. The sign-in screens keep their light card. */
 html[data-theme="dark"] {
   color-scheme: dark;
-  --green-dark: #2A6A50;
+  --green-dark: #A8376A;
   --butter: #C9A443;    --butter-bg: #3A3322;
-  --bg: #151916;        --tint: #1E2420;      --surface: #1C211E;
+  --bg: #181517;        --tint: #221D20;      --surface: #1F1B1E;
   --ink: #ECE8DF;       --ink-2: #ECE8DF;     --ink-3: #ECE8DF;
-  --line: #333B36;      --line-strong: #4D5650;
+  --line: #3B3338;      --line-strong: #574D53;
   --good: #7CC495;      --good-bg: #1F3327;
   --watch: #E2B653;     --watch-bg: #3A3120;  --watch-dot: #D2A43C;
   --over: #F2836B;      --over-bg: #3E2520;
   --puzzle: #ADA7EC;    --puzzle-bg: #2A2840;
-  --hover: #252C28;     --track: #2C332F;     --link: #8FCBA8;
+  --hover: #2A2427;     --track: #312A2E;     --link: #F0A6C6;
 }
 html[data-theme="dark"] .screen.center {
   color-scheme: light;
   --butter: #B8902C; --butter-bg: #F3EBD3; --bg: #FBF9F5; --tint: #EFEBE0; --surface: #FFFEFB;
   --ink: #262624; --ink-2: #45443F; --ink-3: #6E6B63; --line: #BDB7A9; --line-strong: #6E6A61;
   --good: #2F6B3E; --good-bg: #E4EDE1; --watch: #86621A; --watch-bg: #F4EAD0; --watch-dot: #B8902C;
-  --over: #A3341F; --over-bg: #F4DFD8; --hover: #F6F2E7; --track: #ECE8DE; --link: #1F4D3A;
+  --over: #A3341F; --over-bg: #F4DFD8; --hover: #F6F2E7; --track: #ECE8DE; --link: #8E2A55;
 }
-html[data-theme="dark"] header { border-bottom-color: #0C1A13; }
-html[data-theme="dark"] .toast { background: #ECE8DF; color: #151916; }
+html[data-theme="dark"] header { border-bottom-color: #2A0A18; }
+html[data-theme="dark"] .toast { background: #ECE8DF; color: #181517; }
 html[data-theme="dark"] code { background: var(--tint); }
 html[data-theme="dark"] table.perf tbody tr:hover, html[data-theme="dark"] table.perf tbody tr:nth-child(even) { background: var(--hover); }
 html[data-theme="dark"] .gauge-mark { border-color: var(--surface); }
@@ -495,7 +495,7 @@ html[data-theme="dark"] .sign-toggle button { background: var(--surface); color:
    Tickets stay paper-colored in dark mode, like real printer tickets. */
 .tonight {
   --ticket: #FFFDF7; --t-ink: #262624; --t-rule: #D8D1C0; --t-soft: #F3EBD3; --clip: #3B3A36;
-  --t-good: #2F6B3E; --t-watch: #86621A; --t-over: #A3341F; --t-link: #1F4D3A; --t-shadow: rgba(38,38,36,.16);
+  --t-good: #2F6B3E; --t-watch: #86621A; --t-over: #A3341F; --t-link: #8E2A55; --t-shadow: rgba(38,38,36,.16);
   --t-mono: 'Courier New', Courier, ui-monospace, monospace;
   padding: 22px clamp(16px, 4vw, 40px) 40px;
 }
@@ -721,7 +721,7 @@ table.sched tfoot td { border-bottom: none; border-top: 2px solid var(--ink); fo
 .mode-switch { margin-left: auto; display: inline-flex; border: 1px solid rgba(251, 249, 245, .45); border-radius: 6px; overflow: hidden; flex-shrink: 0; }
 .mode-switch button { background: transparent; color: #FBF9F5; border: none; font: 700 13px Verdana, Geneva, sans-serif; padding: 7px 14px; cursor: pointer; }
 .mode-switch button + button { border-left: 1px solid rgba(251, 249, 245, .45); }
-.mode-switch button[aria-pressed="true"] { background: #FBF9F5; color: var(--deep, #163829); }
+.mode-switch button[aria-pressed="true"] { background: #FBF9F5; color: var(--deep, #6E1F42); }
 .mode-switch + .where { margin-left: 18px; }
 .mode-overview #pinnedTabs { display: none; }
 @media (max-width: 560px) { .mode-switch button { padding: 6px 9px; font-size: 12px; } .mode-switch + .where { margin-left: 10px; } }
@@ -841,10 +841,10 @@ fieldset.addr legend { padding: 0; margin-bottom: 4px; font-size: 14px; font-wei
 .proc-chain { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid #2B4C7E; border-radius: 6px; font-size: 13.5px; }
 .proc-chain strong { font-size: 15.5px; }
 .proc-info { font: 13px/1.45 Verdana, Geneva, sans-serif; color: #22231F; max-width: 260px; }
-.proc-info a { color: #1F4D3A; font-weight: 600; }
+.proc-info a { color: #8E2A55; font-weight: 600; }
 @media (max-width: 900px) { .proc-grid { grid-template-columns: 1fr; } #procMap { height: 380px; } .proc-list-card { max-height: none; } }
 .proc-grid { margin-bottom: 18px; }
-.proc-dot.proc-home { width: 14px; height: 14px; background: #163829; border: 3px solid #B8902C; box-shadow: none; vertical-align: -2px; }
+.proc-dot.proc-home { width: 14px; height: 14px; background: #6E1F42; border: 3px solid #B8902C; box-shadow: none; vertical-align: -2px; }
 .proc-msg { font-size: 15px; line-height: 1.5; margin: 4px 0 12px; }
 .proc-why { margin-top: 14px; font-size: 12.5px; } .proc-why summary { cursor: pointer; font-weight: 700; } .proc-why ul { margin: 6px 0 0; padding-left: 18px; line-height: 1.5; word-break: break-word; }
 

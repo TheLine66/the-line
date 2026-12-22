@@ -1300,7 +1300,7 @@ function procDrawSources() {
   if (!proc.map) return;
   const home = { lat: proc.geo.lat, lng: proc.geo.lon }, list = procVisible();
   procClearPins();
-  const ring = new google.maps.Circle({ map: proc.map, center: home, radius: proc.radius * 1609.34, strokeColor: "#163829", strokeOpacity: 0.5, strokeWeight: 1, fillOpacity: 0, clickable: false });
+  const ring = new google.maps.Circle({ map: proc.map, center: home, radius: proc.radius * 1609.34, strokeColor: "#6E1F42", strokeOpacity: 0.5, strokeWeight: 1, fillOpacity: 0, clickable: false });
   proc.pins.push(ring);
   const label = (s) => (s.type === "local" ? LOCAL_KINDS[s.kind] : s.kind);
   for (const s of list) {
@@ -1310,7 +1310,7 @@ function procDrawSources() {
     proc.pins.push(m);
   }
   // The restaurant goes on last so it's never hidden under a source next door.
-  const you = new google.maps.Marker({ map: proc.map, position: home, title: rest.name, icon: dotIcon("#163829", 10, "#B8902C", 4), zIndex: 9999 });
+  const you = new google.maps.Marker({ map: proc.map, position: home, title: rest.name, icon: dotIcon("#6E1F42", 10, "#B8902C", 4), zIndex: 9999 });
   you.addListener("click", () => { proc.info.setContent(`<div class="proc-info"><strong>${esc(rest.name)}</strong><br>${esc(oneLineAddress(rest))}</div>`); proc.info.open({ map: proc.map, anchor: you }); });
   proc.pins.push(you);
   if (!proc.sources) { proc.map.setCenter(home); proc.map.setZoom(11); return; }

@@ -7,8 +7,8 @@
    ===================================================================== */
 :root {
   /* ---- Main colors ------------------------------------------------ */
-  --green:      #1F4D3A;   /* buttons, links, active tab (the "trust" color) */
-  --green-dark: #163A2B;   /* buttons when you hover over them               */
+  --green:      #8E2A55;   /* buttons, links, active tab (the "trust" color) */
+  --green-dark: #6E1F42;   /* buttons when you hover over them               */
   --butter:     #F2C94C;   /* highlight: logo stripe, selected dish          */
   --butter-bg:  #FFF6D9;   /* soft butter: selected row, the insight box     */
   --bg:         #F4F6F3;   /* page background                                */
@@ -161,7 +161,7 @@ button, input, select { font-family: inherit; }
   font-size: 16px; padding: 11px 13px; border-radius: var(--radius-sm); width: 100%; min-width: 0;
   border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink);
 }
-.auth-card input:focus, #settingsForm input:focus, .auth-card select:focus { border-color: var(--green); outline: 2px solid rgba(31,77,58,0.18); outline-offset: 0; }
+.auth-card input:focus, #settingsForm input:focus, .auth-card select:focus { border-color: var(--green); outline: 2px solid rgba(142,42,85,0.18); outline-offset: 0; }
 .form-msg { font-size: 14px; min-height: 1em; margin: 14px 0 0; color: var(--over); }
 .form-msg.ok { color: var(--good); }
 .row-links { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; }
@@ -365,7 +365,7 @@ table.perf tbody tr:hover { background: #F7F9F7; }
   font-size: 15px; padding: 8px 10px; min-height: 38px; max-width: 100%;
   border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink);
 }
-.chart-card input:focus, .panel input:focus, .panel select:focus { border-color: var(--green); outline: 2px solid rgba(31,77,58,0.18); outline-offset: 0; }
+.chart-card input:focus, .panel input:focus, .panel select:focus { border-color: var(--green); outline: 2px solid rgba(142,42,85,0.18); outline-offset: 0; }
 .chart-card input.short, .panel input.short { width: 110px; }
 .chart-card input.search { width: 300px; }
 table.edit { width: 100%; border-collapse: collapse; }
@@ -413,7 +413,7 @@ table.edit td input[type=checkbox] { width: auto; min-width: 0; min-height: 0; }
   font: inherit; font-size: 15px; padding: 9px 10px; min-height: 72px; resize: vertical; width: 100%;
   border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink);
 }
-.panel textarea:focus { border-color: var(--green); outline: 2px solid rgba(31,77,58,0.18); outline-offset: 0; }
+.panel textarea:focus { border-color: var(--green); outline: 2px solid rgba(142,42,85,0.18); outline-offset: 0; }
 .panel .form-grid input, .panel .form-grid select { width: 100%; }
 .panel.mod .preview { margin-top: 4px; margin-bottom: 30px; }
 .row-card { position: relative; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 44px 0 14px; margin-bottom: 10px; background: #FAFBFA; }
